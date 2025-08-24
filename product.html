@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         body {
+       background-color:  rgb(138, 135, 135);
+      
+       
+       background-repeat: no-repeat;
+    }
+    h1{
+      align-items: center;
+      text-align: center;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: red;
+    }
+    
+  .container{
+  margin-top: 90px;
+    display: flex;
+    gap: 15px;
+       flex-wrap: wrap;
+    justify-content: center;
+  }    
+  .card {
+
+    box-sizing: border-box;
+    background-color: rgb(97, 213, 218);
+    width: 200px;
+    border-radius: 20px;
+    font-style: italic;
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+    background-color: rgb(190, 65, 190);
+  }
+  .card img {
+     border-radius: 15px;
+    width: 100%;
+    height: 130px;
+  }
+   .card-body {
+    padding: 20px;
+    text-align: center;
+    height: 130px;
+  }
+
+ button{
+     background-color: rgb(5, 206, 49);
+     color: rgb(10, 8, 8);
+     border: solid;
+        }
+button:hover{
+            background-color: blue;
+        }
+      nav{
+            background-color: rgb(223, 129, 129);
+            display: flex;
+            justify-content: space-between;
+        }
+         .left ,.right {
+            list-style-type: none;   
+         }
+          .left li ,.right li {
+         display: inline-block;
+          }
+          li a,a{
+            text-decoration: none;
+            padding: 10px;
+             font-size: 20px;
+          }  
+           .content{
+           position: absolute;
+           left: 170px;
+           display: grid;
+        row-gap: 10px;
+        top: 50px;
+           grid-template-rows:repeat(2,1fr) ;
+          }  
+          .slid range{
+           color:blue;
+           align-items: center;
+           text-align: center;
+          }  
+    </style>
+</head>
+<body>
+     <div class="nav">
+    <nav>
+         <ul class="left">
+            <li><a href="">ShopNow</a></li>
+         </ul>
+         <ul class="right"> 
+            <li><a href="ecommerce.html"> Home</a></li>
+            <li><a href="product.html">Products</a></li>
+            <li><a href="addcard.html">cart</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+    </div> <br><br><br><br><br><br><br>
+<h2>Filters</h2>
+<label><b> Category</b></label>
+<select>
+  <option >All</option>
+   <option >All</option>
+</select>
+<div class="slid">
+<h3> price Range:</h3>
+  <input type="range" min="1" max="100" value="50" >
+</div>
+  <div class="content">
+     <div class="container">
+    <div class="card">
+          <img src="image/earpods.jpeg" alt="Profile Image">
+          <div class="card-body">
+            <h3> EAR PODS</h3>
+            <h4>$1600</h4>
+            <button><a href="earpods.html">View</a> </button>
+            </div>
+            </div>
+
+            <div class="card"> 
+             <img src="image/speaker.jpeg" alt="Profile Image">
+          <div class="card-body">
+            <h3>SPEAKER</h3>
+            <h4>$10000</h4>
+            <button> <a href="speaker.html">View</a> </button>
+            </div>
+        </div>
+         <div class="card"> 
+            <img src="image/smartwatch.jpeg" alt="Profile Image">
+          <div class="card-body">
+            <h3>SMARTWATCH</h3>
+            <h4>$2000</h4>
+            <button> <a href="watch.html">View</a> </button>
+            </div>
+             </div>
+              <div class="card">
+        <img src="image/phone.jpeg" alt="Profile Image">
+          <div class="card-body">
+            <h3> SMART PHONE</h3>
+            <h4>$35000</h4>
+            <button><a href="phone.html" target="_blank">View </a> </button> <br>
+            </div>
+             </div>
+              <div class="card">
+                 <img src="image/mouse.jpeg" alt="Profile Image">
+          <div class="card-body">
+            <h3>RED MOUSE </h3>
+            <h4>$3000</h4>
+            <button><a href="mouse.html" target="_blank">View </a> </button>
+            </div>
+             </div>
+
+              <div class="card">
+          <img src="image/earpods.jpeg" alt="Profile Image">
+          <div class="card-body">
+            <h3> EAR PODS</h3>
+            <h4>$1600</h4>
+          
+            <button><a href="earpods.html" target="_blank">View </a> </button>
+            </div>
+            </div>
+              <div class="card">
+         <img src="image/lap.jpeg" alt="Profile Image">
+          <div class="card-body">
+            <h3>LAPTOP</h3>
+            <h4>$40000</h4>
+            <button><a href="lap.html" target="_blank">View </a> </button>
+            </div>
+             </div>
+              <div class="card">
+                <img src="image/mouse1.jpeg" alt="Profile Image">
+          <div class="card-body">
+            <h3>MOUSE</h3>
+            <h4>$1500</h4>
+            <button><a href="mouse.html" target="_blank">View </a> </button>
+            </div>
+        </div>
+           <div class="card">
+                 <img src="image/mouse.jpeg" alt="Profile Image">
+          <div class="card-body">
+            <h3>RED MOUSE </h3>
+            <h4>$3000</h4> 
+            <button><a href="mouse.html" target="_blank">View </a> </button>
+            </div>
+             </div>
+                   <div class="card">
+         <img src="image/lap.jpeg" alt="Profile Image">
+          <div class="card-body">
+            <h3>LAPTOP</h3>
+            <h4>$40000</h4>
+            <button><a href="lap.html" target="_blank">View </a> </button>
+            </div>
+             </div>
+         </div>
+           </div>
+
+</body>
+</html> 

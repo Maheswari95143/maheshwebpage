@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+      background-image: url(image/tree.webp); 
+      background-size: cover;
+        }
+        h1{
+            text-align: center;
+            font-size: 38px;
+            font-style: bold;
+            color: white;
+            margin-top: 50px;
+        }
+          h1::first-letter{
+            color: yellow;
+        }
+        nav{
+            background-color: rgb(223, 129, 129);
+            display: flex;
+            justify-content: space-between;
+        }
+      
+         .left ,.right {
+            list-style-type: none;   
+         }
+          .left li ,.right li {
+         display: inline-block;
+          }
+          li a,a{
+            text-decoration: none;
+            padding: 10px;
+             font-size: 30px;
+          }
+
+  .container {
+  padding-top: 150px;
+    background-color:rgb(30, 156, 160);
+  margin-top: 90px;
+    display: flex;
+    gap: 20px;
+    padding-left: 50px;
+  } 
+  header{
+  color: white;
+  text-align: center;
+  top: 20px;
+  }     
+  .card {
+    box-sizing: border-box;
+    background-color: rgb(218, 191, 199);
+    width: 180px;
+    border-radius: 20px;
+    font-style: italic;
+     margin-left: 60px;
+  }
+  .card:hover {
+    transform: translateY(-5px);
+    background-color: rgb(207, 119, 207);
+  }
+  .card img {
+     border-radius: 15px;
+    width: 100%;
+    height: 130px;
+  }
+   .card-body {
+    padding: 20px;
+    text-align: center;
+    height: 120px;
+  }
+ .card-body button{
+         background-color: #05ce31;
+         color: black;
+     border: solid;
+     margin-left: 20px;
+        } 
+        button{
+            background-color: rgb(53, 212, 53);
+            color: rgb(170, 7, 7);
+            align-items: center;
+            text-align: center;
+            font-size: 15px;
+            margin-left: 45%;
+        }
+        footer{
+            background-color: rgb(219, 216, 5);
+            align-items: center;
+             justify-content: center;
+             text-align: center;
+        }
+       footer  li{
+            list-style: none;
+            display: inline;
+            margin-left: 15px;
+        }
+        .center { 
+          position:absolute;
+        
+          top: 650px;
+          left: 40%;
+        font-size: 40px;
+        color: azure;
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">
+    <nav>
+         <ul class="left">
+            <li><a href="">ShopNow</a></li>
+              </ul>
+              <ul class="right"> 
+            <li><a href="ecommerce.html"> Home</a></li>
+            <li><a href="product.html">Products</a></li>
+            <li><a href="addcard.html">Cart</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+    </div>
+    <h1>Welcome To ShopNow</h1>
+    <button><a href="product.html" target="_blank">ShopNow</a> </button><br> <br>
+    <br> <br> <br> <br> <br> <br><br> <br>  
+    <br><br> <br> <br><br> <br>  
+     <div class="container " > 
+      <div class="center"> Featured Products</div>
+  
+      <br><br> <br>  <br><br> <br> 
+      
+    <div class="card">
+          <img src="image/earpods.jpeg" alt="Profile Image">
+          <div class="card-body">
+            <h3> EAR PODS</h3>
+            <h4>$1600</h4>         
+               <button><a href="earpods.html">View</a> </button>
+            </div>
+            </div>
+            <div class="card"> 
+             <img src="image/speaker.jpeg" alt="Profile Image">
+          <div class="card-body">
+            <h3>SPEAKER</h3>
+            <h4>$10000</h4>
+            <button><a href="speaker.html">View</a> </button>
+            </div>
+        </div>
+         <div class="card"> 
+            <img src="image/smartwatch.jpeg" alt="Profile Image">
+          <div class="card-body">
+            <h3>SMARTWATCH</h3>
+            <h4>$2000</h4>
+            <button> <a href="watch.html">View</a> </button>
+            </div>
+             </div>
+              <div class="card">
+        <img src="image/phone.jpeg" alt="Profile Image">
+          <div class="card-body">
+            <h3> SMART PHONE</h3>
+            <h4>$35000</h4>
+            <button><a href="phone.html" target="_blank">View </a> </button><br>
+            </div>
+             </div>
+          <div class="card">
+         <img src="image/lap.jpeg" alt="Profile Image">
+          <div class="card-body">
+            <h3>LAPTOP</h3>
+            <h4>$40000</h4>
+            <button><a href="lap.html" target="_blank">View </a> </button>
+            </div>
+             </div>
+             </div>
+             <br> <br>
+
+    <footer>
+        <a href="">@123shopnow electronic devices</a><br> 
+        <li>Twitter</li>
+          <li>Instagram</li>
+            <li>Facebook</li>
+    </footer>
+</body>
+</html>
